@@ -435,9 +435,9 @@ module.exports = {
       groupCaption: 'El equipo de New Horizons Insurance en nuestra oficina de Tampa.',
       // Cargo de cada integrante (mismo id que en site.js). Las tarjetas muestran foto, nombre y cargo.
       members: {
-        nory: { role: 'Homeowners Insurance Specialist' },
-        michel: { role: 'Senior Commercial Lines Account Manager' },
-        aaron: { role: 'Insurance Agent' },
+        nory: { role: 'Especialista en Seguros de Hogar' },
+        michel: { role: 'Gerente Sénior de Cuentas Comerciales' },
+        aaron: { role: 'Agente de Seguros' },
       },
     },
   },

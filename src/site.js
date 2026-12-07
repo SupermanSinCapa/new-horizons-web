@@ -82,12 +82,12 @@ module.exports = {
   // existe, se muestra un espacio con las iniciales. Textos en content/*.js.
   // María tiene su propia sección; las tarjetas del equipo muestran a los demás.
   team: [
-    { id: 'maria', name: 'María González', photo: 'maria-gonzalez.jpg', whatsapp: '18134083770', whatsappDisplay: '(813) 408-3770' },
-    { id: 'nory', name: 'Norelvys Rodríguez', photo: 'nory.jpg' },
-    { id: 'michel', name: 'Michel Arteaga', photo: 'michel.jpg' },
-    { id: 'aaron', name: 'Aaron Gonzalez', photo: 'aaron.jpg' },
+    { id: 'maria', name: 'María González', photo: 'maria-gonzalez.webp', whatsapp: '18134083770', whatsappDisplay: '(813) 408-3770' },
+    { id: 'nory', name: 'Norelvys Rodríguez', photo: 'nory.webp' },
+    { id: 'michel', name: 'Michel Arteaga', photo: 'michel.webp' },
+    { id: 'aaron', name: 'Aaron Gonzalez', photo: 'aaron.webp' },
   ],
-  groupPhoto: 'equipo.jpg',
+  groupPhoto: 'equipo.webp',
   // Fotos gratuitas de Unsplash (licencia libre para uso comercial): id de cada foto.
   photos: {
     hero: 'photo-1561063139-e183e66909c4',

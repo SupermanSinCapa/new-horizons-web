@@ -429,43 +429,11 @@ module.exports = {
       label: 'Our team',
       heading: 'The people behind your policy.',
       groupCaption: 'The New Horizons Insurance team at our Tampa office.',
-      readMore: 'Read more',
-      readLess: 'Show less',
+      // Cargo de cada integrante (mismo id que en site.js). Las tarjetas muestran foto, nombre y cargo.
       members: {
-        nory: {
-          role: 'Homeowners Insurance Specialist',
-          bio: [
-            'As part of the New Horizons Insurance team, Nory specializes in Homeowners Insurance, with extensive experience in quotes, policy issuance, renewals, and underwriting requirements.',
-            'She works closely with Realtors and Lenders throughout Florida, helping homeowners secure competitive coverage and maximize savings through credits such as Wind Mitigation and other property inspections.',
-            'With access to approximately 25 insurance carriers specializing in property and flood insurance, she compares coverage options to find the best fit for each client’s needs. She also maintains professional relationships with inspectors, plumbers, and electricians to help clients meet insurance requirements.',
-            'Additionally, she helps clients explore potential savings by bundling their home and auto insurance through the agency.',
-            'One of the benefits of working with her is personalized annual renewal reviews. She proactively reviews each client’s policies, evaluates coverage, and searches for better options and additional savings opportunities year after year.',
-            'Her philosophy is simple: Protect what clients have worked so hard to build while keeping insurance affordable.',
-          ],
-          closing: 'Because your home deserves protection, and your wallet deserves a break too.',
-        },
-        michel: {
-          role: 'Senior Commercial Lines Account Manager',
-          bio: [
-            'With over five years of experience in the insurance industry, Michel Arteaga is a highly knowledgeable and dedicated insurance professional with expertise across all major personal and commercial lines, specializing in Commercial Insurance.',
-            'From small businesses to large commercial enterprises, Michel has extensive experience handling diverse and complex insurance needs across industries such as construction, hospitality, retail, and more.',
-            'Known for her exceptional work ethic, attention to detail, and in-depth industry knowledge, Michel goes above and beyond to find coverage solutions tailored to each client’s unique needs. She takes pride in building lasting relationships and delivering outstanding service.',
-            'Michel believes no account is too big or too small. Every client deserves the same dedication, expertise, and personalized attention.',
-          ],
-          closing: 'Whether you’re launching a new business, expanding your operations, or looking for better insurance solutions, Michel is ready to put her expertise to work for you. Connect with Michel today and experience the difference of having a dedicated insurance professional on your side.',
-        },
-        aaron: {
-          role: 'Insurance Agent',
-          bio: [
-            'As part of the New Horizons Insurance team, Aaron specializes in helping individuals and families find, manage, and maintain Personal and Commercial Auto Insurance coverage tailored to their needs and budgets.',
-            'He assists clients with everything from obtaining new insurance quotes to managing existing policies, including adding or removing drivers and vehicles, adjusting coverage, updating policy information, reviewing payment status, and exploring additional coverage options.',
-            'With experience in Liability, Collision, Comprehensive, and other auto insurance protections, he takes the time to educate clients about their coverage and help them make informed decisions.',
-            'For Commercial Auto Insurance, Aaron works with business owners to explore competitive coverage options and obtain quotes that meet their company’s vehicle insurance needs.',
-            'His goal is to make the insurance process simple, convenient, and stress-free by providing friendly, reliable, and personalized customer service.',
-            'He is committed to building lasting relationships, keeping clients’ policies up to date, and helping them find coverage that offers the right balance of protection and affordability.',
-          ],
-          closing: 'Because protecting what drives your life and business should never be complicated.',
-        },
+        nory: { role: 'Homeowners Insurance Specialist' },
+        michel: { role: 'Senior Commercial Lines Account Manager' },
+        aaron: { role: 'Insurance Agent' },
       },
     },
   },

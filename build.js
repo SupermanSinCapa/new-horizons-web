@@ -831,18 +831,11 @@ function aboutPage(c) {
     <ul class="team-grid">
       ${site.team.filter((mem) => mem.id !== 'maria').map((mem) => {
         const info = t.members[mem.id] || {};
-        const [first, ...rest] = info.bio || [];
         return `<li class="team-card spotlight reveal">
         ${portrait(c, mem.name, mem.photo, 'portrait')}
         <div class="team-body">
           <h3 class="team-name">${mem.name}</h3>
           <p class="team-role">${info.role || c.ui.profileSoon}</p>
-          ${first ? `<p class="team-text">${first}</p>` : ''}
-          ${rest.length || info.closing ? `<details class="team-more">
-            <summary><span class="more">${t.readMore}</span><span class="less">${t.readLess}</span></summary>
-            ${rest.map((x) => `<p class="team-text">${x}</p>`).join('')}
-            ${info.closing ? `<p class="team-closing">${info.closing}</p>` : ''}
-          </details>` : ''}
         </div>
       </li>`;
       }).join('\n      ')}

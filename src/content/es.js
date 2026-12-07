@@ -433,48 +433,11 @@ module.exports = {
       label: 'Nuestro equipo',
       heading: 'Las personas detrás de tu póliza.',
       groupCaption: 'El equipo de New Horizons Insurance en nuestra oficina de Tampa.',
-      // Rol y descripción de cada integrante (mismo `id` que en site.js).
-      readMore: 'Leer más',
-      readLess: 'Ver menos',
-      // Presentación de cada integrante (mismo id que en site.js).
+      // Cargo de cada integrante (mismo id que en site.js). Las tarjetas muestran foto, nombre y cargo.
       members: {
-        nory: {
-          role: 'Directora de Seguros de Vivienda',
-          bio: [
-            'Como parte del equipo de New Horizons Insurance, Nory se especializa en seguros de vivienda y cuenta con amplia experiencia en cotizaciones, emisión de pólizas, renovaciones y requisitos de las compañías aseguradoras.',
-            'Trabaja estrechamente con agentes de bienes raíces y prestamistas hipotecarios en toda Florida, ayudando a los propietarios a encontrar coberturas competitivas y aprovechar posibles descuentos mediante inspecciones como Wind Mitigation y otras evaluaciones de la propiedad.',
-            'Con acceso a aproximadamente 25 compañías aseguradoras especializadas en propiedades e inundaciones, Nory compara diferentes opciones para encontrar la cobertura que mejor se adapte a las necesidades de cada cliente.',
-            'Además, mantiene relaciones profesionales con inspectores, plomeros y electricistas para ayudar a los clientes a cumplir con los requisitos de sus aseguradoras.',
-            'También asesora a los clientes sobre oportunidades de ahorro al combinar los seguros de vivienda y automóvil a través de nuestra agencia.',
-            'Uno de los beneficios de trabajar con Nory es su servicio personalizado de revisión anual de pólizas. Cada año evalúa las coberturas, revisa las renovaciones y busca alternativas que puedan ofrecer mejores condiciones y oportunidades de ahorro.',
-            'Su filosofía es sencilla: proteger aquello que tanto esfuerzo les ha costado construir a nuestros clientes, procurando mantener sus seguros a precios accesibles.',
-          ],
-          closing: 'Porque tu hogar merece protección y tu bolsillo también merece un descanso.',
-        },
-        michel: {
-          role: 'Directora de Seguros Comerciales',
-          bio: [
-            'Con más de cinco años de experiencia en la industria de seguros, Michel Arteaga es una profesional comprometida y altamente capacitada, con amplios conocimientos en seguros personales y comerciales, especializada en seguros para negocios.',
-            'Desde pequeñas empresas hasta grandes operaciones comerciales, Michel cuenta con experiencia atendiendo diversas necesidades de seguros en sectores como la construcción, la hotelería, el comercio y muchas otras industrias.',
-            'Reconocida por su dedicación, atención a los detalles y conocimientos de la industria, Michel se esfuerza por encontrar soluciones de cobertura adaptadas a las necesidades particulares de cada cliente. Su prioridad es construir relaciones duraderas y ofrecer un servicio excepcional.',
-            'Michel cree que ningún cliente es demasiado grande ni demasiado pequeño. Todos merecen la misma dedicación, experiencia y atención personalizada.',
-            'Ya sea que estés comenzando un negocio, ampliando tus operaciones o buscando mejores opciones de seguros, Michel está preparada para ayudarte a encontrar la protección adecuada.',
-          ],
-          closing: 'Comunícate con Michel y descubre la diferencia de contar con una profesional comprometida con tus necesidades.',
-        },
-        aaron: {
-          role: 'Agente de Seguros',
-          bio: [
-            'Como parte del equipo de New Horizons Insurance, Aaron se especializa en ayudar a personas y familias a encontrar, administrar y mantener seguros de automóviles personales y comerciales que se adapten a sus necesidades y presupuestos.',
-            'Aaron acompaña a sus clientes durante todo el proceso, desde obtener nuevas cotizaciones hasta administrar sus pólizas existentes.',
-            'Sus servicios incluyen agregar o eliminar conductores y vehículos, modificar coberturas, actualizar información, revisar el estado de los pagos y explorar nuevas opciones de protección.',
-            'Con experiencia en coberturas de responsabilidad civil, colisión, cobertura comprensiva y otras protecciones para automóviles, Aaron dedica tiempo a explicar las diferentes opciones para que sus clientes puedan tomar decisiones informadas.',
-            'En seguros de automóviles comerciales, trabaja directamente con propietarios de negocios para encontrar opciones competitivas que respondan a las necesidades de sus vehículos y operaciones.',
-            'Su objetivo es hacer que el proceso de obtener y mantener un seguro sea sencillo, conveniente y sin complicaciones, ofreciendo siempre un servicio amable, confiable y personalizado.',
-            'Aaron está comprometido con construir relaciones duraderas, mantener las pólizas de sus clientes actualizadas y ayudarlos a encontrar el equilibrio adecuado entre protección y precio.',
-          ],
-          closing: 'Porque proteger lo que mueve tu vida y tu negocio no debería ser complicado.',
-        },
+        nory: { role: 'Homeowners Insurance Specialist' },
+        michel: { role: 'Senior Commercial Lines Account Manager' },
+        aaron: { role: 'Insurance Agent' },
       },
     },
   },
